@@ -1,3 +1,10 @@
+# [1.10.0](https://github.com/CycriLabs/keycloak/compare/1.9.0...1.10.0) (2026-12-19)
+
+
+### Features
+
+* bump keycloak to 26.8.3 ([31107e8](https://github.com/CycriLabs/keycloak/commit/31107e8a000ad54feea04edd54273dee59e8e488))
+
 # [1.9.0](https://github.com/CycriLabs/keycloak/compare/1.8.1...1.9.0) (2026-07-19)
 
 
