@@ -1,3 +1,11 @@
+## [1.10.1](https://github.com/CycriLabs/keycloak/compare/1.10.0...1.10.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* bump keycloak to 26.8.4 ([90d55f6](https://github.com/CycriLabs/keycloak/commit/90d55f62b3145a530d8b3c9ccc2792e16da2ae35))
+* repair docker compose health checks ([b0ce9d6](https://github.com/CycriLabs/keycloak/commit/b0ce9d68cb971f46e34bb66e3254197a5e4a15bc))
+
 # [1.10.0](https://github.com/CycriLabs/keycloak/compare/1.9.0...1.10.0) (2026-12-19)
 
 
