@@ -16,4 +16,4 @@ This is a keycloak image that is optimized. It is based on the official keycloak
 | 1.7.x         | 26.5.6           |
 | 1.8.x         | 26.6.3           |
 | 1.9.x         | 26.7.0           |
-| 1.10.x        | 26.8.3           |
+| 1.10.x        | 26.8.4           |
