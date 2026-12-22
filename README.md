@@ -2,6 +2,15 @@
 
 This is a keycloak image that is optimized. It is based on the official keycloak image, but with some modifications to make it more suitable for fast start-up times.
 
+## Image tags
+
+| Tag         | Content                                            |
+|-------------|----------------------------------------------------|
+| `1.10.1`    | A specific release                                 |
+| `1.10`, `1` | The newest release of that minor or major version  |
+| `latest`    | The newest release                                 |
+| `next`      | The unreleased state of the `develop` branch       |
+
 ## Versions
 
 | Image Version | Keycloak Version |

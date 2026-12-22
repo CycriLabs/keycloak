@@ -44,9 +44,13 @@ jobs:
           ref: ${{ github.ref }}
           fetch-depth: 0
 
-      - name: Retrieve tag
+      # e.g. 1.10.1, 1.10, 1 and latest
+      - name: Retrieve image tags
         run: |
-          echo "TAG=$(git describe --abbrev=0 --tags)" >> $GITHUB_OUTPUT
+          TAG=$(git describe --abbrev=0 --tags)
+          echo "TAG=${TAG}" >> $GITHUB_OUTPUT
+          echo "TAG_MAJOR_MINOR=$(echo "${TAG}" | cut -d. -f1,2)" >> $GITHUB_OUTPUT
+          echo "TAG_MAJOR=$(echo "${TAG}" | cut -d. -f1)" >> $GITHUB_OUTPUT
         id: version
 
       - name: Set up QEMU
@@ -70,3 +74,6 @@ jobs:
           push: true
           tags: |
             ghcr.io/cycrilabs/keycloak:${{ steps.version.outputs.TAG }}
+            ghcr.io/cycrilabs/keycloak:${{ steps.version.outputs.TAG_MAJOR_MINOR }}
+            ghcr.io/cycrilabs/keycloak:${{ steps.version.outputs.TAG_MAJOR }}
+            ghcr.io/cycrilabs/keycloak:latest
